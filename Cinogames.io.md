@@ -23,7 +23,12 @@ The year 2023 witnessed a momentous achievement as Cinogames.io obtained a prest
 
 In summary, Cinogames.io's history is a testament to the unwavering spirit of innovation, resilience, and dedication to delivering on the promise of "BE THE HOUSE." From its modest beginnings to its soaring success and the strategic alliances forged along the way, Cinogames.io is a story of growth, trust, and a bright future in the ever-evolving landscape of blockchain gaming.
 
+<details>
+<summary>
+
 # Roadmap
+
+</summary>
 
 ## PHASE 1
 - Grand Opening of Cinogames.io 
@@ -52,5 +57,38 @@ In summary, Cinogames.io's history is a testament to the unwavering spirit of in
 - Exclusive affiliate marketing program
 - Tier 1 streamer partnerships
 - Web3 partnerships and integrations
+
+</details>
+
+# Tokenomics 
+
+Total Supply : 
+Taxes : 3% / 3%
+Distribution :
+Burned : 
+
+# Casino platform
+
+<details>
+<summary> 
+
+### Curacao License 
+
+</summary>
+
+https://validator.antillephone.com/validate?domain=cinogames.io&seal_id=461f456cda2f353e256cdf7a9b95091a93d882cfd1df9bae1224b71c8dcfe833989cb161e24a84ce4f35338ee43988fd&stamp=97220106443e03d4533c81a6381951e4#
+
+</details>
+
+
+Casino Games: Our casino features a wide variety of games, including classic slots, video slots, blackjack, roulette, baccarat, and more. We work with top game developers to ensure that our players have access to the latest and most exciting games.
+Live Dealer Games: For a more authentic casino experience, we offer live dealer games in which players can interact with real dealers and other players in real-time.
+Sportsbook: Our sportsbook section allows you to bet on a wide range of sporting events from around the world. From football to basketball, tennis to esports, we've got you covered.
+Utilize $CINO in the Casino: We offer the ability to utilize $CINO tokens in our casino, providing players with even more flexibility and convenience when it comes to gaming. Players can now deposit, play and win with $CINO while taking advantage of our community-driven platform, which is completely crowdfunded via token taxes.
+Fair Gaming: We use blockchain technology to guarantee fair and transparent gaming outcomes. Our platform ensures that all games are randomized and cannot be manipulated.
+
+
+
+
 
 
