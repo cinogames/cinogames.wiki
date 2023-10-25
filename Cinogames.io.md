@@ -30,7 +30,7 @@ In summary, Cinogames.io's history is a testament to the unwavering spirit of in
 
 </summary>
 
-## PHASE 1
+## Phase 1
 - Grand Opening of Cinogames.io 
 - relaunch of $CINO token
 - 3000 token holders
@@ -39,7 +39,7 @@ In summary, Cinogames.io's history is a testament to the unwavering spirit of in
 - Poker room addition to casino
 - influencer partnerships
 
-## PHASE 2
+## Phase 2
 - 5000 $CINO token holders
 - 2500 active casino users
 - integration of $CINO into the cinogames.io platform as a currency to wager
@@ -49,7 +49,7 @@ In summary, Cinogames.io's history is a testament to the unwavering spirit of in
 - traditional influencer marketing (sports / entertainment)
 - tier 1 exchange listing
 
-## PHASE 3
+## Phase 3
 - 10000 $CINO holders
 - 5000 active casino users
 - Team expansion
@@ -60,12 +60,17 @@ In summary, Cinogames.io's history is a testament to the unwavering spirit of in
 
 </details>
 
+
 # Tokenomics 
 
-Total Supply : 
-Taxes : 3% / 3%
-Distribution :
-Burned : 
+- Total Supply : 
+- Taxes : 3% / 3%
+- Distribution :
+- Burned : 
+
+## Token Functionality
+
+
 
 # Casino platform
 
