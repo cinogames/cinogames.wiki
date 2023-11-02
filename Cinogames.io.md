@@ -63,10 +63,9 @@ In summary, Cinogames.io's history is a testament to the unwavering spirit of in
 
 # Tokenomics 
 
-- Total Supply : 
+- Total Supply : 70M
 - Taxes : 3% / 3%
-- Distribution :
-- Burned : 
+
 
 ## Token Functionality
 
