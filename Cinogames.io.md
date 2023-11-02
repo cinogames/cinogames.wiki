@@ -90,10 +90,14 @@ https://validator.antillephone.com/validate?domain=cinogames.io&seal_id=461f456c
 
 </details>
 
+### Casino Games
 
-Casino Games: Our casino features a wide variety of games, including classic slots, video slots, blackjack, roulette, baccarat, and more. We work with top game developers to ensure that our players have access to the latest and most exciting games.
+Our casino features a wide variety of games, including classic slots, video slots, blackjack, roulette, baccarat, and more. We work with top game developers to ensure that our players have access to the latest and most exciting games.
 Live Dealer Games: For a more authentic casino experience, we offer live dealer games in which players can interact with real dealers and other players in real-time.
-Sportsbook: Our sportsbook section allows you to bet on a wide range of sporting events from around the world. From football to basketball, tennis to esports, we've got you covered.
+
+### Sportsbook
+
+Our sportsbook section allows you to bet on a wide range of sporting events from around the world. From football to basketball, tennis to esports, we've got you covered.
 Utilize $CINO in the Casino: We offer the ability to utilize $CINO tokens in our casino, providing players with even more flexibility and convenience when it comes to gaming. Players can now deposit, play and win with $CINO while taking advantage of our community-driven platform, which is completely crowdfunded via token taxes.
 Fair Gaming: We use blockchain technology to guarantee fair and transparent gaming outcomes. Our platform ensures that all games are randomized and cannot be manipulated.
 
