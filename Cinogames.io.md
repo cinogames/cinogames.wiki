@@ -87,6 +87,8 @@ https://validator.antillephone.com/validate?domain=cinogames.io&seal_id=461f456c
 
 </details>
 
+
+
 ### Casino Games
 
 Our casino features a wide variety of games, including classic slots, video slots, blackjack, roulette, baccarat, and more. We work with top game developers to ensure that our players have access to the latest and most exciting games.
@@ -95,10 +97,30 @@ Live Dealer Games: For a more authentic casino experience, we offer live dealer 
 ### Sportsbook
 
 Our sportsbook section allows you to bet on a wide range of sporting events from around the world. From football to basketball, tennis to esports, we've got you covered.
-Utilize $CINO in the Casino: We offer the ability to utilize $CINO tokens in our casino, providing players with even more flexibility and convenience when it comes to gaming. Players can now deposit, play and win with $CINO while taking advantage of our community-driven platform, which is completely crowdfunded via token taxes.
-Fair Gaming: We use blockchain technology to guarantee fair and transparent gaming outcomes. Our platform ensures that all games are randomized and cannot be manipulated.
+
+### Utilize $CINO in the Casino
+
+We offer the ability to utilize $CINO tokens in our casino, providing players with even more flexibility and convenience when it comes to gaming. Players can now deposit, play and win with $CINO while taking advantage of our community-driven platform.
+
+### Live Dealer Games
+
+For a more authentic casino experience, we offer live dealer games in which players can interact with real dealers and other players in real-time.
+
+### Battlepass
+
+Introducing a revolutionary approach to the online casino experience, we are thrilled to announce the incorporation of an engaging battlepass system. Imagine a gaming environment where every wager, every spin, and every play contributes to your journey through an immersive casino adventure. Our innovative battlepass not only amplifies the thrill of gaming but also offers exciting rewards at every milestone. As you explore the vast array of games, each win propels you further along the tiers, unlocking exclusive bonuses, free spins, and even $CINO tokens—the heart of our digital ecosystem. This gamified progression transforms your time at the casino into a captivating adventure, fostering a sense of achievement and camaraderie within our vibrant community. Join us as we redefine the online casino landscape, making every moment memorable and every play rewarding. The future of gaming is here, and it's shaped by the exciting possibilities of our casino battlepass.
+
+<details>
+<summary> 
+
+### Updated Restricted Country List 
+
+</summary>
 
 
+USA, France, The Netherlands,  the Dutch Caribbean Islands (Aruba, Curaçao, and Sint Maarten);  Bonaire, St Eustatius, Saba, Malta, UK, LV, LT, EST, Germany, Austria, Czech Republic, Hungary, Serbia, Portugal, Spain, Ontario (Canada), Cyprus, Slovakia, Slovenia, Australia
+
+</details>
 
 
 
