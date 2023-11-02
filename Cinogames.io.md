@@ -32,27 +32,26 @@ In summary, Cinogames.io's history is a testament to the unwavering spirit of in
 
 ## Phase 1
 - Grand Opening of Cinogames.io 
-- relaunch of $CINO token
-- 3000 token holders
-- 1000 active casino users
-- streaming and affiliate marketing programs
+- Re-launch of the $CINO token
+- 3,000 token holders
+- 1,000 active casino users
+- Streamer and affiliate marketing programs
 - Poker room addition to casino
 - influencer partnerships
 
 ## Phase 2
-- 5000 $CINO token holders
-- 2500 active casino users
-- integration of $CINO into the cinogames.io platform as a currency to wager
+- 5,000 $CINO token holders
+- 2,500 active casino users
+- Integration of $CINO into the cinogames.io platform as a currency to wager
 - $CINO token utilized for rewards system in cinogames.io
-- Launch of Cinogames battlepass for use in the casino  
+- Launch of the Cinogames battlepass for use in the casino  
 - international marketing campaigns targeting countries with large online gambling populations
 - traditional influencer marketing (sports / entertainment)
 - tier 1 exchange listing
 
 ## Phase 3
-- 10000 $CINO holders
-- 5000 active casino users
-- Team expansion
+- 10,000 $CINO holders
+- 5,000 active casino users
 - Cinogames metaverse development
 - Exclusive affiliate marketing program
 - Tier 1 streamer partnerships
