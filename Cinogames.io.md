@@ -70,6 +70,12 @@ In summary, Cinogames.io's history is a testament to the unwavering spirit of in
 
 ## Token Functionality
 
+The integration of the $CINO token into the Cinogames casino is the keystone aspect of our strategy. Leveraging blockchain technologies, we empower $CINO token holders to "BE THE HOUSE." Cinogames is committed to utilizing 10% - 25% of Net Monthly Revenue to buy $CINO token and burn it. This creates scarcity and a deflationary aspect to the token by removing $CINO from circulation. A portion of these profits will also be used to stabilize the liquidity pool through providing liquidity on uniswap. This requires that the $CINO token is purchased on-chain and paired with $ETH of equal value. Between these two mechanisms, the $CINO token will be deflationary while still having readily available liquidity for trading on exchanges.
+
+The functionality of $CINO tokens extend beyond permitting holders to “BE THE HOUSE.” $CINO will evolve into a functional currency within the casino ecosystem by introducing innovative mechanics.  For example, incorporating $CINO tokens as a viable payment option in the casino. This allows holders and users to utilize their tokens in wagering, which results in on-chain volume of the $CINO token. To ensure seamless wagering experiences, Cinogames casino is committed to purchasing $CINO tokens off-chain as necessary to fulfill wagers and maintain account balances. 
+
+In addition, $CINO tokens will also be used as a reward within the casino battlepass, adding an extra layer of engagement and value for our community. With the roll-out of the battlepass, users will be able to purchase access using $CINO tokens as a seasonal entry. Through  leveling the battlepass, users will earn $CINO, along with classic casino bonuses like loyalty points, free spins, rakeback and plenty more. This provides further utility to the $CINO token allowing it to be used as a currency within the platform.  
+
 
 
 # Casino platform
