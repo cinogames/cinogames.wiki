@@ -12,23 +12,21 @@ Our mission is to revolutionize the online gaming and gambling industries by ass
 
 ## History
 
-In the midst of the 2021 crypto bull market, Cinogames.io embarked on a visionary journey with a single, profound concept in mind: "BE THE HOUSE." This concept translated into a cryptocurrency token known as $CINO, strategically designed to reward its holders with the privileges of owning a casino. Born on the Ethereum blockchain, $CINO quickly became a symbol of innovation and promise in the crypto space.
+In the midst of the 2021 crypto bull market, Cinogames embarked on a visionary journey with a single, profound concept in mind: "BE THE HOUSE." This concept translated into a cryptocurrency token known as $CINO, strategically designed to reward its holders with the privileges of owning a casino.
 
-With an initial market capitalization of a mere $3,000, $CINO's meteoric rise was nothing short of spectacular. At its zenith, it soared to an all-time high of $3.4 million, leaving a trail of awe and excitement in its wake. The $CINO community grew rapidly, amassing over 2,500 dedicated holders who recognized the potential of this unique venture.
+With an initial market capitalization of $3,000, $CINO's meteoric rise was nothing short of spectacular. At its peak, it soared to an all-time high of $3.4 million. The $CINO community grew rapidly, amassing over 2,500 dedicated holders who recognized the potential of this unique venture.
 
-In 2022, Cinogames.io solidified its commitment to excellence by forging a significant contractual agreement with Softgamings, the foremost white-label casino developers in the industry. This partnership marked a significant milestone in the journey, reinforcing Cinogames.io's dedication to creating a world-class online casino and sportsbook product.
+In 2022, Cinogames solidified its commitment to excellence by forging a significant contractual agreement with Softgamings, the foremost white-label casino developers in the industry. This partnership marked a significant milestone in the journey, reinforcing Cinogames’ dedication to creating a world-class online casino and sportsbook product.
 
 Amid the challenging landscape of the bear market that followed, Cinogames persevered. Demonstrating steadfast determination, patience, and meticulous diligence, the team relentlessly pushed forward, continuing to refine and expand their offerings, proving that they were not just another token, but a project with a steadfast commitment to its community and vision.
-The year 2023 witnessed a momentous achievement as Cinogames.io obtained a prestigious gaming license through Curacao, a testament to the company's commitment to transparency, credibility, and regulatory compliance. This pivotal milestone opened new doors for Cinogames.io, propelling it to even greater heights in the realm of blockchain-based gaming and entertainment.
 
-In summary, Cinogames.io's history is a testament to the unwavering spirit of innovation, resilience, and dedication to delivering on the promise of "BE THE HOUSE." From its modest beginnings to its soaring success and the strategic alliances forged along the way, Cinogames.io is a story of growth, trust, and a bright future in the ever-evolving landscape of blockchain gaming.
+The year 2023 witnessed a momentous achievement as Cinogames.io obtained a prestigious gaming license through Curacao, a testament to the company's commitment to transparency, credibility, and regulatory compliance. This pivotal milestone opened new doors for Cinogames, propelling it to even greater heights in the realm of blockchain-based gaming and entertainment.
 
-<details>
-<summary>
+In summary, Cinogames' history is a testament to the unwavering spirit of innovation, resilience, and dedication to delivering on the promise of "BE THE HOUSE." From its modest beginnings to its soaring success and the strategic alliances forged along the way, Cinogames is a story of growth, trust, and a bright future in the ever-evolving landscape of blockchain gaming.
+
+
 
 # Roadmap
-
-</summary>
 
 ## Phase 1
 - Grand Opening of Cinogames.io 
